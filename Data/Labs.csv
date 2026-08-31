@@ -1,0 +1,151 @@
+LabID,PatientID,TestName,Result,NormalRange
+1,1048,Blood Sugar (Fasting),152.28,70-100 mg/dL
+2,1044,Hemoglobin,255.02,13-17 g/dL
+3,1063,Blood Sugar (Fasting),130.62,70-100 mg/dL
+4,1047,Vitamin D,212.49,20-50 ng/mL
+5,1056,WBC Count,220.4,4000-11000/uL
+6,1084,Creatinine,185.16,0.6-1.2 mg/dL
+7,1069,Vitamin D,140,20-50 ng/mL
+8,1094,SGPT (ALT),81.25,7-56 U/L
+9,1032,Blood Sugar (Fasting),84.4,70-100 mg/dL
+10,1058,Cholesterol Total,225.39,125-200 mg/dL
+11,1073,SGPT (ALT),200.79,7-56 U/L
+12,1044,Hemoglobin,148.8,13-17 g/dL
+13,1042,WBC Count,146.78,4000-11000/uL
+14,1046,Creatinine,102.76,0.6-1.2 mg/dL
+15,1077,Creatinine,167.18,0.6-1.2 mg/dL
+16,1067,Cholesterol Total,26.6,125-200 mg/dL
+17,1093,TSH,147.08,0.4-4.0 mIU/L
+18,1098,Cholesterol Total,207.49,125-200 mg/dL
+19,1083,Vitamin D,135,20-50 ng/mL
+20,1003,Blood Sugar (Fasting),88.98,70-100 mg/dL
+21,1052,Cholesterol Total,92.56,125-200 mg/dL
+22,1075,Platelet Count,142.5,150000-450000/uL
+23,1068,Platelet Count,128.23,150000-450000/uL
+24,1096,Blood Urea Nitrogen,99.91,7-20 mg/dL
+25,1090,Vitamin D,82,20-50 ng/mL
+26,1033,Cholesterol Total,37.08,125-200 mg/dL
+27,1025,Platelet Count,36.75,150000-450000/uL
+28,1069,WBC Count,58.27,4000-11000/uL
+29,1095,Vitamin D,83.67,20-50 ng/mL
+30,1076,Blood Urea Nitrogen,179.44,7-20 mg/dL
+31,1013,Cholesterol Total,89.58,125-200 mg/dL
+32,1047,WBC Count,91.38,4000-11000/uL
+33,1091,Blood Urea Nitrogen,38.85,7-20 mg/dL
+34,1006,Hemoglobin,166.45,13-17 g/dL
+35,1090,WBC Count,191.72,4000-11000/uL
+36,1097,Vitamin D,31.67,20-50 ng/mL
+37,1002,SGPT (ALT),86.02,7-56 U/L
+38,1062,Vitamin D,102.87,20-50 ng/mL
+39,1007,Creatinine,282.38,0.6-1.2 mg/dL
+40,1062,Blood Sugar (Fasting),246.81,70-100 mg/dL
+41,1052,Vitamin D,23.15,20-50 ng/mL
+42,1081,Hemoglobin,46.37,13-17 g/dL
+43,1073,Creatinine,26.47,0.6-1.2 mg/dL
+44,1032,Blood Sugar (Fasting),167.86,70-100 mg/dL
+45,1054,SGPT (ALT),179.24,7-56 U/L
+46,1080,Cholesterol Total,232.93,125-200 mg/dL
+47,1049,Vitamin D,272.64,20-50 ng/mL
+48,1039,SGPT (ALT),297.02,7-56 U/L
+49,1040,SGPT (ALT),186.69,7-56 U/L
+50,1079,Blood Sugar (Fasting),284.33,70-100 mg/dL
+51,1027,Cholesterol Total,80.13,125-200 mg/dL
+52,1011,WBC Count,72.72,4000-11000/uL
+53,1071,Blood Sugar (Fasting),47.8,70-100 mg/dL
+54,1053,Vitamin D,207.12,20-50 ng/mL
+55,1061,Creatinine,10.76,0.6-1.2 mg/dL
+56,1037,Creatinine,211.19,0.6-1.2 mg/dL
+57,1059,Blood Sugar (Fasting),206.53,70-100 mg/dL
+58,1034,SGPT (ALT),198.69,7-56 U/L
+59,1026,TSH,35.32,0.4-4.0 mIU/L
+60,1029,WBC Count,272.62,4000-11000/uL
+61,1019,Blood Sugar (Fasting),18.83,70-100 mg/dL
+62,1040,SGPT (ALT),224.94,7-56 U/L
+63,1073,Creatinine,132.31,0.6-1.2 mg/dL
+64,1060,Creatinine,210.22,0.6-1.2 mg/dL
+65,1035,Blood Urea Nitrogen,162.45,7-20 mg/dL
+66,1057,Blood Sugar (Fasting),179.81,70-100 mg/dL
+67,1056,Platelet Count,181.51,150000-450000/uL
+68,1004,Blood Sugar (Fasting),69.45,70-100 mg/dL
+69,1087,SGPT (ALT),176.55,7-56 U/L
+70,1003,Creatinine,173.3,0.6-1.2 mg/dL
+71,1098,WBC Count,141.68,4000-11000/uL
+72,1084,Vitamin D,274.91,20-50 ng/mL
+73,1024,SGPT (ALT),131.33,7-56 U/L
+74,1063,Blood Sugar (Fasting),141.53,70-100 mg/dL
+75,1053,Platelet Count,97,150000-450000/uL
+76,1014,WBC Count,99.61,4000-11000/uL
+77,1089,Vitamin D,87.18,20-50 ng/mL
+78,1052,Blood Urea Nitrogen,11.97,7-20 mg/dL
+79,1012,Platelet Count,76.47,150000-450000/uL
+80,1015,TSH,259.61,0.4-4.0 mIU/L
+81,1001,Blood Urea Nitrogen,139.13,7-20 mg/dL
+82,1007,Cholesterol Total,156.01,125-200 mg/dL
+83,1080,Vitamin D,188,20-50 ng/mL
+84,1098,Hemoglobin,61.86,13-17 g/dL
+85,1071,WBC Count,278.37,4000-11000/uL
+86,1057,Vitamin D,37.31,20-50 ng/mL
+87,1081,SGPT (ALT),239.99,7-56 U/L
+88,1091,WBC Count,93.91,4000-11000/uL
+89,1002,Blood Urea Nitrogen,122.99,7-20 mg/dL
+90,1029,Blood Sugar (Fasting),138.97,70-100 mg/dL
+91,1016,WBC Count,150.01,4000-11000/uL
+92,1092,Creatinine,153.15,0.6-1.2 mg/dL
+93,1035,TSH,250.58,0.4-4.0 mIU/L
+94,1061,Cholesterol Total,137.58,125-200 mg/dL
+95,1019,TSH,57.99,0.4-4.0 mIU/L
+96,1077,Blood Urea Nitrogen,224.14,7-20 mg/dL
+97,1018,Blood Sugar (Fasting),83.6,70-100 mg/dL
+98,1054,Platelet Count,280.34,150000-450000/uL
+99,1065,Creatinine,246.34,0.6-1.2 mg/dL
+100,1037,Creatinine,251.41,0.6-1.2 mg/dL
+101,1075,Vitamin D,259.71,20-50 ng/mL
+102,1058,Blood Urea Nitrogen,145.82,7-20 mg/dL
+103,1043,Blood Urea Nitrogen,229.1,7-20 mg/dL
+104,1049,Vitamin D,279.92,20-50 ng/mL
+105,1025,Cholesterol Total,171.97,125-200 mg/dL
+106,1030,TSH,14.05,0.4-4.0 mIU/L
+107,1096,Vitamin D,211.86,20-50 ng/mL
+108,1049,TSH,296.54,0.4-4.0 mIU/L
+109,1084,WBC Count,149.1,4000-11000/uL
+110,1005,WBC Count,151.19,4000-11000/uL
+111,1076,Platelet Count,261.04,150000-450000/uL
+112,1057,Blood Sugar (Fasting),158.26,70-100 mg/dL
+113,1059,Hemoglobin,217.01,13-17 g/dL
+114,1053,WBC Count,23.37,4000-11000/uL
+115,1034,Platelet Count,187.35,150000-450000/uL
+116,1051,Blood Sugar (Fasting),255.68,70-100 mg/dL
+117,1087,Blood Urea Nitrogen,114.62,7-20 mg/dL
+118,1041,Vitamin D,261.84,20-50 ng/mL
+119,1005,SGPT (ALT),21.46,7-56 U/L
+120,1081,Creatinine,299.23,0.6-1.2 mg/dL
+121,1096,Blood Sugar (Fasting),130.76,70-100 mg/dL
+122,1013,Blood Sugar (Fasting),133.66,70-100 mg/dL
+123,1089,Creatinine,271.12,0.6-1.2 mg/dL
+124,1006,Platelet Count,239.05,150000-450000/uL
+125,1038,Platelet Count,113.08,150000-450000/uL
+126,1019,Cholesterol Total,159.82,125-200 mg/dL
+127,1073,WBC Count,51.83,4000-11000/uL
+128,1011,SGPT (ALT),261.38,7-56 U/L
+129,1080,Cholesterol Total,149.8,125-200 mg/dL
+130,1075,WBC Count,70.42,4000-11000/uL
+131,1082,Creatinine,138.41,0.6-1.2 mg/dL
+132,1086,Hemoglobin,269.77,13-17 g/dL
+133,1060,Creatinine,203.61,0.6-1.2 mg/dL
+134,1021,Blood Sugar (Fasting),133.08,70-100 mg/dL
+135,1045,SGPT (ALT),90.45,7-56 U/L
+136,1055,Creatinine,137.59,0.6-1.2 mg/dL
+137,1039,Cholesterol Total,299.81,125-200 mg/dL
+138,1062,Blood Sugar (Fasting),71.92,70-100 mg/dL
+139,1074,Platelet Count,172.87,150000-450000/uL
+140,1090,Creatinine,7.56,0.6-1.2 mg/dL
+141,1085,TSH,83.07,0.4-4.0 mIU/L
+142,1073,Hemoglobin,273.27,13-17 g/dL
+143,1096,Vitamin D,250.02,20-50 ng/mL
+144,1037,Cholesterol Total,182.51,125-200 mg/dL
+145,1046,Cholesterol Total,191.35,125-200 mg/dL
+146,1080,Creatinine,203.65,0.6-1.2 mg/dL
+147,1093,WBC Count,188.85,4000-11000/uL
+148,1081,Hemoglobin,93.37,13-17 g/dL
+149,1057,Hemoglobin,174.29,13-17 g/dL
+150,1094,WBC Count,27.95,4000-11000/uL

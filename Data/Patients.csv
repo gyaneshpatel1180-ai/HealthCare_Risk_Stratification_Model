@@ -1,0 +1,101 @@
+PatientID,Name,Age,DiagnosisID,AdmissionDate,DischargeDate,OutcomeID,TreatementCost,DiagnosisName,OutcomeName,Length of Stay,Abnormal Blood sugar Flag
+1001,Alexander Hill,4,12,09-10-2025,13-10-2025,2,741,Bronchitis,Discharged,4,high
+1002,Noah Rhodes,87,12,31-03-2025,10-04-2025,4,207,Bronchitis,Referred,10,normal
+1003,Brandon Henderson,28,4,02-06-2026,12-06-2026,1,2828,Migraine,Recovered,10,normal
+1004,Colleen Wagner,29,8,12-10-2025,25-10-2025,1,3806,Chronic Back Pain,Recovered,13,normal
+1005,Cristian Santos,90,7,15-12-2025,20-12-2025,2,1116,Skin Allergy,Discharged,5,high
+1006,Connie Lawrence,14,2,25-01-2026,27-01-2026,3,4245,Type 2 Diabetes,Under Treatment,2,high
+1007,Abigail Shaffer,6,12,16-04-2026,25-04-2026,1,4867,Bronchitis,Recovered,9,high
+1008,Gina Moore,11,9,28-10-2025,11-11-2025,5,4433,Viral Fever,Deceased,14,#N/A
+1009,Gabrielle Davis,74,4,13-03-2025,14-03-2025,2,3877,Migraine,Discharged,1,#N/A
+1010,Ryan Munoz,30,14,14-04-2025,21-04-2025,3,2294,Thyroid Disorder,Under Treatment,7,#N/A
+1011,Monica Herrera,21,6,30-12-2025,03-01-2026,3,3524,Asthma,Under Treatment,4,normal
+1012,Mr. Juan Calderon,78,11,25-06-2025,04-07-2025,2,859,Anemia,Discharged,9,normal
+1013,Shannon Ray,35,15,13-08-2025,24-08-2025,3,4222,Arthritis,Under Treatment,11,normal
+1014,Angel Perez,30,14,02-02-2025,15-02-2025,3,2036,Thyroid Disorder,Under Treatment,13,normal
+1015,Bobby Hall,28,15,19-11-2025,23-11-2025,4,2008,Arthritis,Referred,4,high
+1016,Diana Reid,19,5,23-05-2025,27-05-2025,5,2718,Common Cold,Deceased,4,high
+1017,Jacqueline Clark,75,7,06-01-2026,10-01-2026,2,2572,Skin Allergy,Discharged,4,#N/A
+1018,Timothy Wong,7,14,23-04-2025,26-04-2025,2,3971,Thyroid Disorder,Discharged,3,normal
+1019,Carolyn Daniel,77,2,30-01-2026,06-02-2026,5,4981,Type 2 Diabetes,Deceased,7,normal
+1020,Jamie Mayo,71,14,12-01-2025,23-01-2025,1,3424,Thyroid Disorder,Recovered,11,#N/A
+1021,Kristin Cohen,83,6,25-04-2025,30-04-2025,4,833,Asthma,Referred,5,high
+1022,Ricardo Perez,34,9,02-07-2025,11-07-2025,1,4359,Viral Fever,Recovered,9,#N/A
+1023,Emily Adams,82,9,23-07-2025,26-07-2025,3,3824,Viral Fever,Under Treatment,3,#N/A
+1024,Tommy Walter,77,6,16-05-2026,17-05-2026,1,4649,Asthma,Recovered,1,high
+1025,Mary Foster,31,1,04-09-2025,14-09-2025,1,474,Hypertension,Recovered,10,normal
+1026,Judy Baker,9,13,30-06-2026,13-07-2026,2,686,Kidney Stone,Discharged,13,normal
+1027,Kristina Baker,71,3,29-09-2025,08-10-2025,5,2145,Fracture - Left Arm,Deceased,9,normal
+1028,Steven Ross,70,13,25-07-2025,06-08-2025,3,2025,Kidney Stone,Under Treatment,12,#N/A
+1029,Yolanda Hicks,57,15,14-06-2026,22-06-2026,1,1277,Arthritis,Recovered,8,high
+1030,Anthony Rodriguez,44,1,24-08-2025,03-09-2025,2,86,Hypertension,Discharged,10,normal
+1031,Ricky Henderson,30,2,02-02-2025,16-02-2025,3,401,Type 2 Diabetes,Under Treatment,14,#N/A
+1032,James Ferrell,36,11,13-05-2026,17-05-2026,5,705,Anemia,Deceased,4,normal
+1033,Tricia Valencia,32,13,30-04-2026,13-05-2026,4,993,Kidney Stone,Referred,13,normal
+1034,Nathan Maldonado,85,7,29-12-2025,05-01-2026,4,2362,Skin Allergy,Referred,7,high
+1035,Derek Davidson,87,11,11-04-2025,12-04-2025,4,3655,Anemia,Referred,1,high
+1036,Jeffrey Chavez,32,4,14-07-2025,23-07-2025,4,744,Migraine,Referred,9,#N/A
+1037,Shawn Baker,36,8,13-09-2025,27-09-2025,1,2243,Chronic Back Pain,Recovered,14,high
+1038,Christopher Gaines,7,11,16-01-2025,18-01-2025,2,873,Anemia,Discharged,2,normal
+1039,Elizabeth Fowler,62,4,15-02-2026,16-02-2026,2,1926,Migraine,Discharged,1,high
+1040,Brittany Farmer,34,15,11-04-2026,16-04-2026,4,3498,Arthritis,Referred,5,high
+1041,Paula Moreno,20,4,31-10-2025,04-11-2025,1,2917,Migraine,Recovered,4,high
+1042,Fred Smith,41,1,21-02-2025,03-03-2025,4,2539,Hypertension,Referred,10,high
+1043,Shawn Decker,8,9,24-03-2025,07-04-2025,2,389,Viral Fever,Discharged,14,high
+1044,Anthony Humphrey,87,14,29-08-2025,05-09-2025,1,4711,Thyroid Disorder,Recovered,7,high
+1045,Bradley Tucker,75,10,10-02-2025,20-02-2025,1,2125,Gastritis,Recovered,10,normal
+1046,Paige Cannon,34,4,18-11-2025,22-11-2025,3,2009,Migraine,Under Treatment,4,normal
+1047,Karen Pierce,59,6,16-03-2025,17-03-2025,4,3125,Asthma,Referred,1,high
+1048,Shane Henderson,10,9,07-08-2025,16-08-2025,3,706,Viral Fever,Under Treatment,9,high
+1049,Kimberly Blair,9,15,08-09-2025,14-09-2025,3,831,Arthritis,Under Treatment,6,high
+1050,Emily Carney,79,13,26-06-2026,27-06-2026,5,1532,Kidney Stone,Deceased,1,#N/A
+1051,Jeffrey Holmes,18,5,29-04-2025,01-05-2025,5,819,Common Cold,Deceased,2,high
+1052,Courtney Morgan,78,4,18-12-2025,22-12-2025,3,2552,Migraine,Under Treatment,4,normal
+1053,Crystal Robinson,7,2,10-03-2026,24-03-2026,3,268,Type 2 Diabetes,Under Treatment,14,high
+1054,Lynn Perez,17,11,26-09-2025,29-09-2025,4,2781,Anemia,Referred,3,high
+1055,Shannon Jones,72,1,25-04-2025,27-04-2025,2,2751,Hypertension,Discharged,2,high
+1056,Maureen Lewis,75,9,01-06-2025,08-06-2025,2,257,Viral Fever,Discharged,7,high
+1057,Taylor Duncan,6,15,02-01-2026,06-01-2026,2,3351,Arthritis,Discharged,4,high
+1058,Rachel Aguirre,72,15,21-02-2026,03-03-2026,2,4633,Arthritis,Discharged,10,high
+1059,Brent Jordan,21,13,01-07-2025,08-07-2025,1,938,Kidney Stone,Recovered,7,high
+1060,Julie Daniel,53,13,12-09-2025,17-09-2025,2,3948,Kidney Stone,Discharged,5,high
+1061,William Garcia,49,14,09-02-2025,23-02-2025,4,1151,Thyroid Disorder,Referred,14,normal
+1062,Gina Hensley,45,5,22-08-2025,26-08-2025,1,3317,Common Cold,Recovered,4,normal
+1063,Cheryl West,43,5,13-03-2025,26-03-2025,3,1788,Common Cold,Under Treatment,13,high
+1064,Diana Wright,87,14,04-07-2026,10-07-2026,1,621,Thyroid Disorder,Recovered,6,#N/A
+1065,Jessica Callahan,23,10,29-09-2025,30-09-2025,1,3003,Gastritis,Recovered,1,high
+1066,Amber Kidd,41,7,08-06-2026,10-06-2026,4,4503,Skin Allergy,Referred,2,#N/A
+1067,Wayne House,33,1,23-03-2026,24-03-2026,5,4632,Hypertension,Deceased,1,normal
+1068,Christopher Tucker,47,7,13-03-2025,24-03-2025,3,3135,Skin Allergy,Under Treatment,11,high
+1069,James Brown,39,9,13-11-2025,24-11-2025,4,1665,Viral Fever,Referred,11,high
+1070,Victoria Baker,71,3,16-07-2025,23-07-2025,4,3403,Fracture - Left Arm,Referred,7,#N/A
+1071,Jesse Henderson,79,10,05-11-2025,12-11-2025,5,4177,Gastritis,Deceased,7,normal
+1072,Whitney Peters,37,4,17-03-2026,30-03-2026,5,3053,Migraine,Deceased,13,#N/A
+1073,Brittney Phillips,60,8,29-03-2026,09-04-2026,2,2580,Chronic Back Pain,Discharged,11,high
+1074,Mr. Joshua Adkins,85,2,18-10-2025,27-10-2025,5,1709,Type 2 Diabetes,Deceased,9,high
+1075,Kevin Shaw,87,5,19-08-2025,01-09-2025,2,779,Common Cold,Discharged,13,high
+1076,Christopher Yu,32,8,16-03-2025,24-03-2025,4,4436,Chronic Back Pain,Referred,8,high
+1077,Cody Larson,90,7,22-05-2026,29-05-2026,2,780,Skin Allergy,Discharged,7,high
+1078,David Wilson,14,13,12-03-2026,16-03-2026,2,4030,Kidney Stone,Discharged,4,#N/A
+1079,Danielle Wheeler,7,9,13-09-2025,27-09-2025,1,2309,Viral Fever,Recovered,14,high
+1080,Jennifer Silva,86,9,21-11-2025,04-12-2025,4,3083,Viral Fever,Referred,13,high
+1081,Taylor Harris,71,8,12-06-2025,24-06-2025,4,2278,Chronic Back Pain,Referred,12,normal
+1082,David Foster,82,5,18-06-2026,26-06-2026,2,1409,Common Cold,Discharged,8,high
+1083,Elijah Stewart,37,4,06-10-2025,12-10-2025,3,4470,Migraine,Under Treatment,6,high
+1084,Benjamin Ellis,18,3,25-08-2025,01-09-2025,2,3547,Fracture - Left Arm,Discharged,7,high
+1085,Dr. Benjamin Lewis III,54,7,05-12-2025,14-12-2025,4,2108,Skin Allergy,Referred,9,normal
+1086,Stanley Suarez,54,7,21-01-2025,04-02-2025,5,1933,Skin Allergy,Deceased,14,high
+1087,Christopher Bass,46,5,04-02-2026,18-02-2026,4,2714,Common Cold,Referred,14,high
+1088,Logan Archer,63,4,07-10-2025,14-10-2025,4,194,Migraine,Referred,7,#N/A
+1089,Aimee Montoya,86,11,19-02-2026,03-03-2026,2,4211,Anemia,Discharged,12,normal
+1090,Matthew Mcmillan,80,9,28-01-2025,04-02-2025,5,2844,Viral Fever,Deceased,7,normal
+1091,Brian Rodriguez,11,11,15-03-2026,18-03-2026,4,950,Anemia,Referred,3,normal
+1092,Denise Jacobs,49,6,05-08-2025,13-08-2025,3,1721,Asthma,Under Treatment,8,high
+1093,Christina Walters,36,13,08-03-2026,13-03-2026,1,2378,Kidney Stone,Recovered,5,high
+1094,John Whitehead,45,4,12-03-2025,25-03-2025,1,3783,Migraine,Recovered,13,normal
+1095,Brandon Henderson,26,14,21-01-2025,31-01-2025,2,1231,Thyroid Disorder,Discharged,10,normal
+1096,April Wise,86,2,12-08-2025,20-08-2025,3,3846,Type 2 Diabetes,Under Treatment,8,normal
+1097,Dennis Figueroa,78,10,28-04-2025,11-05-2025,2,4825,Gastritis,Discharged,13,normal
+1098,Jeffrey Smith,75,1,16-11-2025,26-11-2025,4,2013,Hypertension,Referred,10,high
+1099,Stephen Mckee,10,10,06-09-2025,08-09-2025,3,4259,Gastritis,Under Treatment,2,#N/A
+1100,Ruben Aguilar,73,13,12-02-2025,18-02-2025,5,2170,Kidney Stone,Deceased,6,#N/A
